@@ -1,1 +1,2 @@
 print("hello from chromebook")
+print("hello first commit")
